@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fatma ❤️ Burak</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="card-container" id="passwordScreen">
+        <h2 class="question-title">Önce Şifreyi Girmelisin 🔒</h2>
+        <p style="font-size: 14px; color: #666; margin-bottom: 20px;">İpucu: Çıkma tarihimiz (GünAy)</p>
+        
+        <input type="password" id="passwordInput" class="pass-input" placeholder="Şifre...">
+        <p id="errorMsg" class="error-msg">Yanlış şifre prensesim, tekrar dene! 🙅‍♂️</p>
+        
+        <button class="msg-btn btn" id="loginBtn">Giriş Yap</button>
+    </div>
+
+    <div class="card-container" id="questionScreen" style="display: none;">
+        <img class="gif-img" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZnJ3Y3B6OGd4eHEzY3B6OGd4eHEzY3B6OGd4eHEzYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/cLS1cfxvGOPVpf9g3y/giphy.gif" alt="Soru">
+        <h2 class="question-title">Beni seviyor musun?</h2>
+        <div class="button-container">
+            <button class="yes-btn btn" id="yesBtn">Evet</button>
+            <button class="no-btn btn" id="noBtn">Hayır</button>
+        </div>
+    </div>
+
+    <div class="card-container" id="knewItScreen" style="display: none;">
+        <img class="gif-img" src="https://media.giphy.com/media/T86i6yDyOYz7J6dPhf/giphy.gif" alt="Mutlu">
+        <h2 class="question-title" style="margin-bottom: 30px;">Biliyordum! 😍</h2>
+        <button class="msg-btn btn" id="msgBtn">Sana bir mesajım var 💌</button>
+    </div>
+
+    <div class="card-container" id="resultScreen" style="display: none;">
+        
+        <div class="photo-container">
+            <img src="biz.jpeg" alt="Biz">
+        </div>
+
+        <h1>Özür Dilerim...</h1>
+        
+        <p>
+            Seni kırdığım veya üzdüğüm her an için çok pişmanım. 
+            Bu küçük sürprizle yüzünü biraz olsun güldürmek istedim. 
+            Seni her şeyden çok seviyorum. Affet beni ❤️
+        </p>
+
+        <div class="counter-box">
+            <div class="counter-title">Seninle Geçen Süre</div>
+            <div id="timer">Hesaplanıyor...</div>
+        </div>
+
+        <button class="refresh-btn" id="finalBtn">Seni Seviyorum ❤️</button>
+    </div>
+
+    <div class="card-container" id="finalMessageScreen" style="display: none;">
+        <div class="big-heart">❤️</div>
+        <p class="final-text">
+            Seni sevmek o kadar güzel ki her gün yeniden doğuyorsun içime, nefes gibi, güneş gibi...<br><br>
+            Hayat seninle o kadar güzel ki; her gün, her saat, her dakika, her saniye yeniden doğmak gibi...<br><br>
+            <span class="highlight">Seni çok seviyorum sonsuzum.</span>
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

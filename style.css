@@ -1,0 +1,214 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #ffeef2;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Tüm kartlar için ortak stil */
+.card-container {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 450px;
+    width: 90%;
+    z-index: 10;
+    position: absolute;
+    transition: opacity 0.5s ease;
+}
+
+/* Şifre Input Stili */
+.pass-input {
+    padding: 10px 15px;
+    font-size: 16px;
+    border: 2px solid #ff80ab;
+    border-radius: 10px;
+    outline: none;
+    width: 70%;
+    margin-bottom: 15px;
+    text-align: center;
+    color: #d81b60;
+}
+
+.pass-input:focus {
+    border-color: #d81b60;
+    box-shadow: 0 0 5px rgba(216, 27, 96, 0.3);
+}
+
+.error-msg {
+    color: red;
+    font-size: 14px;
+    display: none; /* Başlangıçta gizli */
+    margin-top: -10px;
+    margin-bottom: 15px;
+}
+
+/* Görseller ve Başlıklar */
+.gif-img {
+    width: 100%;
+    max-width: 200px;
+    border-radius: 10px;
+}
+
+.question-title {
+    color: #d32f2f;
+    margin-top: 20px;
+    font-size: 24px;
+}
+
+.button-container {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+    height: 50px;
+}
+
+/* Buton Stilleri */
+.btn {
+    padding: 10px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.yes-btn { background-color: #4CAF50; color: white; z-index: 10; }
+.no-btn { background-color: #f44336; color: white; position: absolute; }
+
+.msg-btn {
+    background-color: #d81b60;
+    color: white;
+    padding: 12px 35px;
+    box-shadow: 0 4px 10px rgba(216, 27, 96, 0.3);
+}
+.msg-btn:hover { background-color: #ad1457; }
+
+/* Final Ekranı (Özür ve Sayaç) */
+h1 {
+    color: #d32f2f;
+    font-family: 'Dancing Script', cursive;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* FOTOĞRAF AYARLARI (Yatay Döndürme) */
+.photo-container {
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
+    overflow: hidden; 
+    height: 250px; 
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo-container img {
+    transform: rotate(90deg); /* Yatay döndürme */
+    width: auto;
+    height: 250px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    border: 4px solid white;
+    object-fit: cover;
+    flex-shrink: 0;
+    min-width: 100%;
+}
+
+.counter-box {
+    background-color: #fff0f3;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    border: 2px dashed #ff80ab;
+}
+
+.counter-title {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#timer {
+    font-size: 18px;
+    font-weight: 600;
+    color: #d81b60;
+}
+
+.refresh-btn {
+    background-color: #e91e63;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 50px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* --- YENİ EKLENEN 5. EKRAN STİLLERİ (SON MESAJ) --- */
+.final-text {
+    font-family: 'Dancing Script', cursive; /* El yazısı fontu */
+    font-size: 20px;
+    color: #880e4f;
+    line-height: 1.6;
+}
+
+.big-heart {
+    font-size: 60px;
+    margin-bottom: 20px;
+    animation: heartbeat 1.5s infinite;
+}
+
+.highlight {
+    font-weight: bold;
+    color: #d32f2f;
+    font-size: 24px;
+    display: block;
+    margin-top: 15px;
+}
+
+@keyframes heartbeat {
+    0% { transform: scale(1); }
+    15% { transform: scale(1.3); }
+    30% { transform: scale(1); }
+    45% { transform: scale(1.15); }
+    60% { transform: scale(1); }
+}
+
+/* Çiçek Animasyonu */
+.flower {
+    position: absolute;
+    top: -50px;
+    font-size: 24px;
+    animation: fall linear infinite;
+    z-index: 100;
+}
+
+@keyframes fall {
+    to { transform: translateY(110vh) rotate(360deg); }
+}
